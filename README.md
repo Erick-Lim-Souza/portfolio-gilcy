@@ -57,6 +57,7 @@ portfolio-gilcy/
 ├── idosos.html                 # Saúde do idoso
 ├── emagrecimento.html          # Remédios para emagrecer
 ├── dr_gilcy.jpeg               # Foto de perfil
+├── favicon.svg                 # Logo e ícone do navegador
 ├── curriculo-gilcy-kelly.pdf   # Currículo (adicionar à pasta)
 └── README.md                   # Este arquivo
 ```
@@ -79,7 +80,6 @@ Todos os arquivos ficam na raiz da pasta. Mantenha os nomes, porque as páginas 
 
 - [ ] Colocar o `curriculo-gilcy-kelly.pdf` na pasta.
 - [ ] Revisar os textos de saúde com a Dra. Gilcy.
-- [ ] Depois da aprovação, remover o selo "Rascunho" das páginas de orientação.
 - [ ] Testar os botões de WhatsApp, e-mail, redes sociais e currículo.
 
 ---
