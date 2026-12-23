@@ -1,33 +1,22 @@
 <div align="center">
 
-<br/>
-
 ```
 ╔─────────────────────────────────────────╗
-│   GILCY KELLY RODRIGUES · PORTFOLIO     │
-│   Farmacêutica Clínica · CRF-GO 23545  │
+│   DRA. GILCY KELLY · PORTFÓLIO          │
+│   Farmacêutica Clínica · CRF-GO 23545   │
 ╚─────────────────────────────────────────╝
 ```
 
-<br/>
+# Portfólio: Dra. Gilcy Kelly dos Santos
 
-# Portfolio — Gilcy Kelly Rodrigues
+**Portfólio profissional com orientações de saúde, desenvolvido em HTML, CSS e JavaScript puros.**
 
-**Portfólio profissional de farmacêutica clínica, desenvolvido em HTML puro com design premium e minimalista.**
-
-<br/>
-
-[![Status](https://img.shields.io/badge/status-live-brightgreen?style=flat-square&color=0C6E67)](https://drgilcykelly.netlify.app)
 [![Netlify](https://img.shields.io/badge/deploy-netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://netlify.com)
 [![HTML5](https://img.shields.io/badge/HTML5-pure-orange?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-custom-blue?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](./LICENSE)
 
-<br/>
-
-[**→ Ver online**](https://drgilcykelly.netlify.app) &nbsp;·&nbsp; [**Reportar problema**](../../issues)
-
-<br/>
+[**→ Ver online**](https://drgilcykelly.netlify.app)
 
 </div>
 
@@ -35,9 +24,9 @@
 
 ## ✦ Sobre o Projeto
 
-Este é o portfólio profissional de **Gilcy Kelly dos Santos Rodrigues**, farmacêutica clínica atuante em Goiânia – GO. O site foi concebido com a proposta de apresentar a trajetória profissional com elegância, credibilidade e clareza, sem abrir mão de uma experiência visual sofisticada.
+Portfólio de **Gilcy Kelly dos Santos**, farmacêutica clínica em Goiânia – GO. O site apresenta a trajetória profissional e reúne orientações de saúde em linguagem simples.
 
-O design segue uma linha **premium minimalista**: tipografia editorial, paleta contida, espaço negativo generoso e microinterações suaves — tudo em um único arquivo HTML, sem dependências de frameworks pesados.
+O layout segue a linha **"Clínica sofisticada"**: azul-marinho com detalhes dourados, topo escuro com a foto integrada ao fundo e animações suaves de rolagem.
 
 ---
 
@@ -45,13 +34,13 @@ O design segue uma linha **premium minimalista**: tipografia editorial, paleta c
 
 | Tecnologia | Uso |
 |---|---|
-| **HTML5 semântico** | Estrutura e acessibilidade |
-| **CSS3 (Custom Properties)** | Design system, layout Grid & Flexbox |
-| **Google Fonts** | Cormorant Garamond + DM Sans |
-| **Vanilla JavaScript** | Intersection Observer (animações de scroll) |
-| **Netlify** | Hospedagem com deploy contínuo via Git |
+| **HTML5** | Estrutura e acessibilidade |
+| **CSS3** | Layout com Grid e Flexbox, responsivo |
+| **Google Fonts** | Newsreader + Manrope |
+| **JavaScript puro** | Animações de rolagem e menu no celular |
+| **Netlify** | Hospedagem |
 
-> Nenhuma biblioteca JavaScript externa. Zero dependências de build. Um único arquivo `index.html`.
+Não usa bibliotecas JavaScript nem precisa de build. Cada página é um arquivo HTML independente.
 
 ---
 
@@ -60,106 +49,98 @@ O design segue uma linha **premium minimalista**: tipografia editorial, paleta c
 ```
 portfolio-gilcy/
 │
-├── index.html          # Página principal (todo o site)
-├── dr_gilcy.jpeg       # Foto de perfil
-│
-├── README.md           # Este arquivo
-├── .gitignore          # Arquivos ignorados pelo Git
-├── LICENSE             # Licença MIT
-└── docs/
-    └── DEPLOY.md       # Guia de deploy no Netlify
+├── index.html                  # Página inicial
+├── sobre.html                  # Trajetória, formação, cursos e competências
+├── mulher.html                 # Saúde da mulher
+├── homem.html                  # Saúde do homem
+├── kids.html                   # Saúde kids
+├── idosos.html                 # Saúde do idoso
+├── emagrecimento.html          # Remédios para emagrecer
+├── dr_gilcy.jpeg               # Foto de perfil
+├── curriculo-gilcy-kelly.pdf   # Currículo (adicionar à pasta)
+└── README.md                   # Este arquivo
 ```
+
+Todos os arquivos ficam na raiz da pasta. Mantenha os nomes, porque as páginas apontam umas para as outras por eles.
 
 ---
 
-## ✦ Seções do Site
+## ✦ Páginas
 
-| # | Seção | Descrição |
-|---|---|---|
-| 1 | **Hero** | Apresentação principal com foto, nome e CTA |
-| 2 | **Sobre** | Perfil profissional com estatísticas e citação |
-| 3 | **Experiência** | Timeline das posições ocupadas |
-| 4 | **Competências** | 6 áreas técnicas em grid escuro |
-| 5 | **Formação** | Graduação e pós-graduação |
-| 6 | **Contato** | E-mail, telefone e localização |
+**`index.html`**: apresentação, resumo sobre, formação e experiência resumidas, áreas de atuação, cards de orientações e contato.
+
+**`sobre.html`**: quem é, trajetória desde 2019, formação, cursos, competências e download do currículo.
+
+**Orientações**: cada tema tem orientações, mitos e verdades, aviso sobre descarte de medicamentos, telefones de emergência e fontes.
+
+---
+
+## ✦ Antes de Publicar
+
+- [ ] Colocar o `curriculo-gilcy-kelly.pdf` na pasta.
+- [ ] Revisar os textos de saúde com a Dra. Gilcy.
+- [ ] Depois da aprovação, remover o selo "Rascunho" das páginas de orientação.
+- [ ] Testar os botões de WhatsApp, e-mail, redes sociais e currículo.
+
+---
+
+## ✦ Atenção ao Conteúdo de Saúde
+
+As orientações são informativas e não substituem consulta com médico ou farmacêutico. Recomendações de saúde mudam: revise os textos e as fontes periodicamente.
 
 ---
 
 ## ✦ Design System
 
 ```
-Paleta de Cores
-───────────────
-  #0C6E67   Teal principal (ações, destaques)
-  #12918A   Teal claro (hover states)
-  #F7F4EF   Cream (background principal)
-  #1A1A1A   Ink (texto principal)
-  #6B7280   Muted (textos secundários)
+Cores
+─────
+  #0C1F3F   Azul-marinho (títulos, botões)
+  #2B5A8C   Azul (destaques)
+  #F3F6FA   Névoa (fundo das seções alternadas)
+  #B08D48   Dourado (detalhes)
 
 Tipografia
 ──────────
-  Display   Cormorant Garamond (300, 400, 500, 600, italic)
-  Body      DM Sans (300, 400, 500)
+  Títulos   Newsreader
+  Texto     Manrope
 ```
 
 ---
 
 ## ✦ Como Usar Localmente
 
-```bash
-# 1. Clone o repositório
-git clone https://github.com/seu-usuario/portfolio-gilcy.git
-
-# 2. Acesse a pasta
-cd portfolio-gilcy
-
-# 3. Abra no navegador (sem servidor necessário)
-open index.html         # macOS
-start index.html        # Windows
-xdg-open index.html     # Linux
-```
+Coloque todos os arquivos na mesma pasta e abra o `index.html` no navegador. Não precisa de servidor. Sem internet, as fontes do Google são substituídas pelas do sistema.
 
 ---
 
 ## ✦ Deploy no Netlify
 
-Consulte o guia completo em [`docs/DEPLOY.md`](./docs/DEPLOY.md).
-
-**Resumo rápido:**
-1. Crie uma conta em [netlify.com](https://netlify.com)
-2. Conecte este repositório GitHub ao Netlify
-3. Configure: Build command vazio · Publish directory: `.` (raiz)
-4. Clique em **Deploy site** — pronto! ✅
-
-O site é atualizado automaticamente a cada `git push`.
+1. Acesse [netlify.com](https://netlify.com) e entre na sua conta.
+2. Envie a pasta completa pelo painel ou conecte o repositório do GitHub.
+3. Com repositório: deixe o Build command vazio e use `.` como Publish directory.
 
 ---
 
 ## ✦ Créditos
 
-Este projeto foi desenvolvido em parceria com o **Green Monster Project**.
-
 | Papel | Profissional |
 |---|---|
-| Desenvolvimento & Design | Dev Erick de Lima Souza · Green Monster Project |
-| Conteúdo & Identidade Profissional | Gilcy Kelly dos Santos Rodrigues |
+| Desenvolvimento e Design | Dev Erick de Lima Souza · Green Monster Project |
+| Conteúdo e Identidade Profissional | Gilcy Kelly dos Santos |
 
 ---
 
 ## ✦ Licença
 
-Distribuído sob a licença **MIT**. Veja [`LICENSE`](./LICENSE) para mais detalhes.
+Distribuído sob a licença **MIT**. Veja o arquivo `LICENSE` do repositório.
 
 ---
 
 <div align="center">
 
-<br/>
-
-Feito com cuidado e atenção aos detalhes.
-
 🟢 **Green Monster Project** · Dev Erick de Lima Souza
 
-**Gilcy Kelly Rodrigues** · Goiânia – GO · 2026
+**Dra. Gilcy Kelly** · Goiânia – GO · 2026
 
 </div>
