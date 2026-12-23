@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gilcy Kelly | Farmacêutica Clínica</title>
+  <meta name="description" content="Gilcy Kelly dos Santos, farmacêutica clínica em Goiânia, GO. Segurança do paciente, dispensação técnica e imunização. CRF-GO 23545." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Gilcy Kelly | Farmacêutica Clínica" />
+  <meta property="og:description" content="Segurança do paciente, dispensação técnica e imunização. Goiânia, GO." />
+  <meta property="og:url" content="https://drgilcykelly.netlify.app/" />
+  <meta property="og:image" content="https://drgilcykelly.netlify.app/dr_gilcy.jpeg" />
+  <!-- Só ativa as animações se o navegador tiver suporte; sem JS o conteúdo aparece normalmente -->
+  <script>if ('IntersectionObserver' in window) document.documentElement.classList.add('js');</script>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 
   <style>
@@ -275,7 +284,7 @@
     }
     .skill-desc {
       margin-top: .6rem; font-size: .85rem;
-      color: rgba(247,244,239,.45); line-height: 1.6;
+      color: rgba(247,244,239,.72); line-height: 1.6;
       font-weight: 300;
     }
 
@@ -383,11 +392,11 @@
     .footer-credit a:hover { opacity: .7; }
 
     /* ─── REVEAL ANIMATIONS ─── */
-    .reveal {
+    .js .reveal {
       opacity: 0; transform: translateY(28px);
       transition: opacity .75s ease, transform .75s ease;
     }
-    .reveal.visible { opacity: 1; transform: none; }
+    .js .reveal.visible { opacity: 1; transform: none; }
 
 /* ==========================================================
    ASSINATURA GREEN MONSTER - ESTILO FARMACÊUTICO
@@ -503,14 +512,92 @@
       .fab-cv   { bottom: 1.4rem; right: 1.4rem; padding: .8rem 1.2rem .8rem .9rem; font-size: .72rem; }
       .fab-ring { bottom: 1.4rem; right: 1.4rem; }
     }
+
+    /* ─── MENU NO CELULAR ─── */
+    .nav-toggle {
+      display: none; width: 44px; height: 44px; margin: -.6rem -.6rem -.6rem 0;
+      background: none; border: 0; color: var(--ink); cursor: pointer;
+      align-items: center; justify-content: center;
+    }
+    .nav-toggle svg { width: 24px; height: 24px; }
+    .nav-toggle path { transition: transform .25s; transform-origin: center; }
+    .nav-toggle[aria-expanded="true"] .l1 { transform: translateY(4px) rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] .l2 { transform: translateY(-4px) rotate(-45deg); }
+    .nav-links a.active { color: var(--teal); }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--teal-lt); outline-offset: 4px; }
+    @media (max-width: 900px) {
+      .js .nav-toggle { display: flex; }
+      .js .nav-links {
+        display: flex; flex-direction: column; gap: 0;
+        position: absolute; top: 100%; left: 0; right: 0;
+        padding: .6rem 1.8rem 1.2rem;
+        background: var(--cream); border-bottom: 1px solid var(--line);
+        visibility: hidden; opacity: 0; transform: translateY(-8px);
+        transition: opacity .25s, transform .25s, visibility .25s;
+      }
+      .js .nav-links.open { visibility: visible; opacity: 1; transform: none; }
+      .nav-links a { display: block; padding: .9rem 0; }
+    }
+
+    /* ─── ANIMAÇÕES DE ROLAGEM ─── */
+    .scroll-progress {
+      position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 101;
+      background: var(--teal); transform: scaleX(0); transform-origin: left;
+      pointer-events: none;
+    }
+    .js .section-label::before {
+      transform: scaleX(0); transform-origin: left;
+      transition: transform .8s ease .35s;
+    }
+    .js .reveal.visible .section-label::before { transform: none; }
+
+    /* Linha do tempo da Experiência */
+    .exp-list { position: relative; --x: calc(160px + 1.2rem); }
+    .exp-list::before, .exp-list::after {
+      content: ''; position: absolute; top: 0; bottom: 0; left: var(--x);
+      width: 1px; background: var(--line);
+    }
+    .exp-list::after {
+      width: 2px; margin-left: -.5px; background: var(--teal);
+      transform: scaleY(var(--p, 1)); transform-origin: top;
+    }
+    .exp-item { position: relative; }
+    .exp-item::before {
+      content: ''; position: absolute; z-index: 1;
+      top: 3.8rem; left: var(--x); width: 11px; height: 11px; margin-left: -5px;
+      border-radius: 50%; border: 2px solid var(--teal); background: var(--teal);
+      transition: background .4s, border-color .4s, box-shadow .4s;
+    }
+    .js .exp-item:not(.on)::before { background: var(--cream); border-color: #B9BDB9; }
+    .js .exp-item.on::before { box-shadow: 0 0 0 6px rgba(12,110,103,.14); }
+    .exp-desc ul { padding-left: 1.1rem; }
+    @media (max-width: 900px) {
+      .exp-list { --x: 5px; }
+      .exp-item { padding-left: 2rem; }
+      .exp-item::before { top: 3.35rem; }
+    }
+
+    /* Respeita quem desativa animações no aparelho */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .js .reveal, .js .section-label::before { opacity: 1; transform: none; }
+      .fab-ring, .scroll-progress { display: none; }
+    }
   </style>
 </head>
 <body>
 
   <!-- NAV -->
+  <div class="scroll-progress" aria-hidden="true"></div>
   <nav>
     <a href="#" class="nav-logo">Gilcy Kelly · dos Santos</a>
-    <ul class="nav-links">
+    <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+      <svg fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true">
+        <path class="l1" d="M4 8h16"/><path class="l2" d="M4 16h16"/>
+      </svg>
+    </button>
+    <ul class="nav-links" id="menu">
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#experiencia">Experiência</a></li>
       <li><a href="#competencias">Competências</a></li>
@@ -548,7 +635,7 @@
          fetchpriority="high">
     
     <div class="hero-badge">
-      <strong>+ 1 ano</strong>
+      <strong>+ 2 ano</strong>
       de experiência clínica
     </div>
   </div>
@@ -566,12 +653,12 @@
         <div class="sobre-left reveal" style="transition-delay:.1s">
           <div class="sobre-stats">
             <div class="stat">
-              <div class="stat-num">+1</div>
+              <div class="stat-num">+2</div>
               <div class="stat-label">Ano de experiência</div>
             </div>
             <div class="stat">
               <div class="stat-num">1</div>
-              <div class="stat-label">Pós-graduação em andamento</div>
+              <div class="stat-label">Pós-graduação concluída</div>
             </div>
             <div class="stat">
               <div class="stat-num">100%</div>
@@ -739,7 +826,7 @@
           </div>
           <div class="edu-degree">Pós Graduação - Farmácia Clínica e Prescrição Farmacêutica</div>
           <div class="edu-inst">INCAF Educação</div>
-          <div class="edu-period">2025 – Presente</div>
+          <div class="edu-period">2025 – 2026</div>
         </div>
       </div>
     </div>
@@ -774,7 +861,7 @@
             </div>
             <div>
               <div class="c-label">E-mail</div>
-              <div class="c-value">drgilcykelly@gmail.com</div>
+              <div class="c-value"><a href="mailto:drgilcykelly@gmail.com" style="color:var(--teal);text-decoration:none;">drgilcykelly@gmail.com</a></div>
             </div>
           </div>
           <div class="contact-item">
@@ -785,7 +872,7 @@
             </div>
             <div>
               <div class="c-label">Telefone / WhatsApp</div>
-              <div class="c-value">(64) 9 9310-7863</div>
+              <div class="c-value"><a href="https://wa.me/5564993107863" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:none;">(64) 9 9310-7863</a></div>
             </div>
           </div>
           <div class="contact-item">
@@ -868,6 +955,61 @@
     }, { threshold: 0.12 });
 
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Menu no celular
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('menu');
+    const setMenu = open => {
+      menu.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    };
+    toggle.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+    menu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+
+    // Animações de rolagem
+    const calm = matchMedia('(prefers-reduced-motion: reduce)');
+    const bar = document.querySelector('.scroll-progress');
+    const frame = document.querySelector('.hero-image-frame');
+    const list = document.querySelector('.exp-list');
+    const items = [...list.querySelectorAll('.exp-item')];
+    const links = [...menu.querySelectorAll('a')];
+    const targets = links.map(a => document.querySelector(a.getAttribute('href')));
+    let ticking = false;
+
+    function update() {
+      ticking = false;
+      const vh = innerHeight, y = scrollY;
+      const max = document.documentElement.scrollHeight - vh;
+
+      // Barra de progresso
+      bar.style.transform = `scaleX(${max > 0 ? Math.min(1, y / max) : 0})`;
+
+      // Profundidade da foto (só em telas largas)
+      frame.style.transform = !calm.matches && innerWidth > 900
+        ? `translateY(${Math.min(y * .09, 60)}px)` : '';
+
+      // Linha do tempo
+      const box = list.getBoundingClientRect();
+      const drawn = calm.matches ? box.height
+        : Math.max(0, Math.min(box.height, vh * .68 - box.top));
+      list.style.setProperty('--p', drawn / box.height);
+      items.forEach(i => i.classList.toggle('on', drawn >= i.offsetTop + 60));
+
+      // Seção atual no menu
+      let current = -1;
+      targets.forEach((t, i) => { if (t.getBoundingClientRect().top <= vh * .4) current = i; });
+      links.forEach((a, i) => {
+        a.classList.toggle('active', i === current);
+        if (i === current) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      });
+    }
+    const request = () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } };
+    addEventListener('scroll', request, { passive: true });
+    addEventListener('resize', request);
+    addEventListener('load', request);
+    update();
   </script>
 </body>
 </html>
